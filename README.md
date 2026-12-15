@@ -20,9 +20,13 @@ v0.5 是离线交互原型。内置地图快照覆盖 9,893 个具名住宅地�
 
 分数和权重用于产品评审。距离是地块参考点到设施的近似直线距离。学校位置不能确定入学资格，设施距离也不能单独用于判断实际影响。
 
-## 学校调查
+## 周边设施调查
 
-[学校调查提示词与验收样例](prompts/school-research.md)覆盖招生地段、升学、师资、场地、课程、督导、民间梯队与家长反馈。原型根据问题或所选学校自动附上调查指令。点击「千问办公」展开任务，核对后复制到千问办公执行，再粘贴 JSON 回填。原型不自动联网或更改学校评分。
+[打开提示词目录](prompts/README.md)可单独使用 15 份简查指令。先看地图，点设施详情或在「千问办公」里输入问题，检查本次核查范围，再复制到千问办公执行。一次最多查三个主题，返回 JSON 后手动回填，不自动改分。
+
+- [医院](prompts/hospital-research.md)、[商场](prompts/commercial-research.md)、[公园](prompts/park-research.md)、[地铁](prompts/metro-research.md)、[区位](prompts/location-research.md)、[小区与新闻](prompts/community-research.md)
+- [学校简查](prompts/school-quick-research.md)用于确认性质和招生范围，追问教师、梯队或升学时切换到[学校详查](prompts/school-research.md)。
+- [八类潜在不利因素](prompts/README.md#潜在不利因素)分别核对铁路、变电站、快速路、露天轨交、环卫、加油站、工业用地和墓园。
 
 ## 研发参考
 
@@ -38,6 +42,7 @@ v0.5 是离线交互原型。内置地图快照覆盖 9,893 个具名住宅地�
 node tests/verify.mjs
 node build.mjs
 node tests/school-prompt.mjs
+node tests/facility-prompts.mjs
 ```
 
 ## 数据来源
