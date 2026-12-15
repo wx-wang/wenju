@@ -1,0 +1,357 @@
+{
+  "simulation": true,
+  "task": {
+    "version": "Q1",
+    "batch": "DEMO-01",
+    "entityId": "demo-mall-01",
+    "kind": "mall",
+    "scope": "上海 · 虚构的晴川里一期（仅演练）",
+    "asOf": "2026-12-15",
+    "question": "核查一期在营状态及六个商业评分字段",
+    "materials": [
+      {
+        "id": "E0",
+        "field": "open",
+        "type": "operator",
+        "publisher": "项目运营公告",
+        "url": null,
+        "date": "2026-12-01",
+        "locator": "虚构材料第1段",
+        "fact": "一期持续营业",
+        "value": true,
+        "unit": null
+      },
+      {
+        "id": "E1",
+        "field": "area",
+        "type": "operator",
+        "publisher": "一期年报",
+        "url": null,
+        "date": "2026-12-01",
+        "locator": "虚构材料第2段",
+        "fact": "已开业商业面积为 56000 平方米",
+        "value": 56000,
+        "unit": "m2"
+      },
+      {
+        "id": "E2",
+        "field": "variety",
+        "type": "operator",
+        "publisher": "在营商户完整导览",
+        "url": null,
+        "date": "2026-12-01",
+        "locator": "虚构材料第3段",
+        "fact": "餐饮、零售、文娱、生活服务四类，未设亲子类",
+        "value": 4,
+        "unit": "类"
+      },
+      {
+        "id": "E3",
+        "field": "brands",
+        "type": "operator",
+        "publisher": "在营品牌名录",
+        "url": null,
+        "date": "2026-12-01",
+        "locator": "虚构材料第4段",
+        "fact": "餐饮和零售均有成熟连锁主力店，导览标明门店类型，未见首店或旗舰店",
+        "value": "多类连锁",
+        "unit": null
+      },
+      {
+        "id": "E4",
+        "field": "reach",
+        "type": "independent",
+        "publisher": "本地研究机构抽样报告",
+        "url": null,
+        "date": "2026-12-01",
+        "locator": "虚构材料第5段",
+        "fact": "多期客流来自相邻多个板块，定位为区域标杆，样本无法推及全市",
+        "value": "跨板块",
+        "unit": null
+      },
+      {
+        "id": "E5",
+        "field": "daily",
+        "type": "operator",
+        "publisher": "生活配套名录",
+        "url": null,
+        "date": "2026-12-01",
+        "locator": "虚构材料第6段",
+        "fact": "日常餐饮和便民服务在营，完整名单无生鲜、综合超市和药房",
+        "value": 2,
+        "unit": "类"
+      },
+      {
+        "id": "E6",
+        "field": "feedback",
+        "type": "feedback",
+        "publisher": "独立体验样本甲",
+        "url": null,
+        "date": "2026-12-01",
+        "locator": "虚构材料第7段",
+        "fact": "过去半年按月等量抽取到访者反馈，服务便利与设施使用多次正面，管理体验中性，未见反复问题",
+        "value": "两主题正面",
+        "unit": null
+      },
+      {
+        "id": "E7",
+        "field": "feedback",
+        "type": "feedback",
+        "publisher": "独立体验样本乙",
+        "url": null,
+        "date": "2026-12-01",
+        "locator": "虚构材料第8段",
+        "fact": "另一机构过去三个月分时段随机访问离场居民，服务便利和设施使用好评反复出现，管理体验中性，无反复问题",
+        "value": "两主题正面",
+        "unit": null
+      }
+    ]
+  },
+  "evidencePack": {
+    "version": "Q1",
+    "batch": "DEMO-01",
+    "entityId": "demo-mall-01",
+    "kind": "mall",
+    "scope": "上海 · 虚构的晴川里一期（仅演练）",
+    "asOf": "2026-12-15",
+    "status": "ready",
+    "available": true,
+    "availabilityRefs": [
+      "E0"
+    ],
+    "evidence": [
+      {
+        "id": "E0",
+        "field": "open",
+        "type": "operator",
+        "publisher": "项目运营公告",
+        "url": null,
+        "date": "2026-12-01",
+        "locator": "虚构材料第1段",
+        "fact": "一期持续营业",
+        "value": true,
+        "unit": null
+      },
+      {
+        "id": "E1",
+        "field": "area",
+        "type": "operator",
+        "publisher": "一期年报",
+        "url": null,
+        "date": "2026-12-01",
+        "locator": "虚构材料第2段",
+        "fact": "已开业商业面积为 56000 平方米",
+        "value": 56000,
+        "unit": "m2"
+      },
+      {
+        "id": "E2",
+        "field": "variety",
+        "type": "operator",
+        "publisher": "在营商户完整导览",
+        "url": null,
+        "date": "2026-12-01",
+        "locator": "虚构材料第3段",
+        "fact": "餐饮、零售、文娱、生活服务四类，未设亲子类",
+        "value": 4,
+        "unit": "类"
+      },
+      {
+        "id": "E3",
+        "field": "brands",
+        "type": "operator",
+        "publisher": "在营品牌名录",
+        "url": null,
+        "date": "2026-12-01",
+        "locator": "虚构材料第4段",
+        "fact": "餐饮和零售均有成熟连锁主力店，导览标明门店类型，未见首店或旗舰店",
+        "value": "多类连锁",
+        "unit": null
+      },
+      {
+        "id": "E4",
+        "field": "reach",
+        "type": "independent",
+        "publisher": "本地研究机构抽样报告",
+        "url": null,
+        "date": "2026-12-01",
+        "locator": "虚构材料第5段",
+        "fact": "多期客流来自相邻多个板块，定位为区域标杆，样本无法推及全市",
+        "value": "跨板块",
+        "unit": null
+      },
+      {
+        "id": "E5",
+        "field": "daily",
+        "type": "operator",
+        "publisher": "生活配套名录",
+        "url": null,
+        "date": "2026-12-01",
+        "locator": "虚构材料第6段",
+        "fact": "日常餐饮和便民服务在营，完整名单无生鲜、综合超市和药房",
+        "value": 2,
+        "unit": "类"
+      },
+      {
+        "id": "E6",
+        "field": "feedback",
+        "type": "feedback",
+        "publisher": "独立体验样本甲",
+        "url": null,
+        "date": "2026-12-01",
+        "locator": "虚构材料第7段",
+        "fact": "过去半年按月等量抽取到访者反馈，服务便利与设施使用多次正面，管理体验中性，未见反复问题",
+        "value": "两主题正面",
+        "unit": null
+      },
+      {
+        "id": "E7",
+        "field": "feedback",
+        "type": "feedback",
+        "publisher": "独立体验样本乙",
+        "url": null,
+        "date": "2026-12-01",
+        "locator": "虚构材料第8段",
+        "fact": "另一机构过去三个月分时段随机访问离场居民，服务便利和设施使用好评反复出现，管理体验中性，无反复问题",
+        "value": "两主题正面",
+        "unit": null
+      }
+    ],
+    "conflicts": [],
+    "gaps": []
+  },
+  "proposal": {
+    "version": "Q1",
+    "batch": "DEMO-01",
+    "entityId": "demo-mall-01",
+    "kind": "mall",
+    "scope": "上海 · 虚构的晴川里一期（仅演练）",
+    "asOf": "2026-12-15",
+    "status": "proposed",
+    "rows": [
+      {
+        "field": "area",
+        "mode": "fact",
+        "value": 56000,
+        "unit": "m2",
+        "band": null,
+        "refs": [
+          "E1"
+        ],
+        "reason": "已开业商业面积为 56000 平方米",
+        "missing": null
+      },
+      {
+        "field": "variety",
+        "mode": "fact",
+        "value": 4,
+        "unit": "类",
+        "band": null,
+        "refs": [
+          "E2"
+        ],
+        "reason": "餐饮、零售、文娱、生活服务四类，未设亲子类",
+        "missing": null
+      },
+      {
+        "field": "brands",
+        "mode": "band",
+        "value": null,
+        "unit": null,
+        "band": "B",
+        "refs": [
+          "E3"
+        ],
+        "reason": "餐饮和零售均有成熟连锁主力店，导览标明门店类型，未见首店或旗舰店",
+        "missing": null
+      },
+      {
+        "field": "reach",
+        "mode": "band",
+        "value": null,
+        "unit": null,
+        "band": "A",
+        "refs": [
+          "E4"
+        ],
+        "reason": "多期客流来自相邻多个板块，定位为区域标杆，样本无法推及全市",
+        "missing": null
+      },
+      {
+        "field": "daily",
+        "mode": "fact",
+        "value": 2,
+        "unit": "类",
+        "band": null,
+        "refs": [
+          "E5"
+        ],
+        "reason": "日常餐饮和便民服务在营，完整名单无生鲜、综合超市和药房",
+        "missing": null
+      },
+      {
+        "field": "feedback",
+        "mode": "band",
+        "value": null,
+        "unit": null,
+        "band": "A",
+        "refs": [
+          "E6",
+          "E7"
+        ],
+        "reason": "两组独立样本均有两项正面主题，未见反复问题",
+        "missing": null
+      }
+    ],
+    "limits": [
+      "样本仅反映受访者体验，全为模拟资料"
+    ],
+    "nextQuestions": []
+  },
+  "review": {
+    "version": "Q1",
+    "batch": "DEMO-01",
+    "entityId": "demo-mall-01",
+    "kind": "mall",
+    "scope": "上海 · 虚构的晴川里一期（仅演练）",
+    "asOf": "2026-12-15",
+    "decision": "simulation",
+    "verifiedRefs": [],
+    "unchecked": [
+      "E0",
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7"
+    ],
+    "issues": [],
+    "summary": "分档与模拟材料一致，不能作为真实原文发布"
+  },
+  "expected": {
+    "weights": [
+      20,
+      20,
+      15,
+      15,
+      15,
+      15
+    ],
+    "values": [
+      80,
+      90,
+      75,
+      90,
+      60,
+      90
+    ],
+    "raw": 81.25,
+    "display": 81.3,
+    "grade": "A",
+    "v06GradePoints": 90,
+    "meters": 800,
+    "contribution": 85.5
+  }
+}

@@ -15,6 +15,12 @@
 3. 选择「地铁和商业优先」，观察个人适合度变化。再要求地铁不超过 800 米、铁路至少 300 米，比较同小区的 7576 地块。
 4. 点击「居住资源指数」，试着把商场甲从 2 公里拉近至 300 米，再恢复到 2 公里。勾选「模拟教育对口资料缺失」，查看已知五项的参考分。
 
+## AI 资源评价 Q1
+
+[产品与研发规则](docs/ai-scoring.md) · [三步提示词和六类规则](prompts/scoring/README.md) · [虚构商场完整演练](examples/scoring/mall.json)
+
+普通问题只查事实。需要评档时，千问办公先整理证据，再按规则给出分项建议，最后独立复核。程序根据审核后的字段计算分数。Q1 提供可复制的指令和本地拼接脚本，网页目前只接受原有调查卡，尚未接通自动评分或发布。
+
 ## 居住资源指数 v0.6
 
 [查看完整评分方案和试算图](docs/resource-index.md) · [计算模块](src/resource-index.mjs) · [自动测试](tests/resource-index.mjs)
@@ -48,6 +54,7 @@
 使用 Node.js 18 或更新版本，在项目根目录运行以下命令。模板与评分函数可独立编辑。构建脚本复用现有单文件中的地图快照，保留原版 `index.html` 再构建。
 
 ```sh
+node tests/ai-scoring.mjs
 node tests/resource-index.mjs
 node tests/verify.mjs
 node build.mjs

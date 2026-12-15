@@ -52,6 +52,12 @@ flowchart TD
 }
 ```
 
+## Q1 资源评价接入
+
+[产品规则与验收](ai-scoring.md) · [指令与接口](../prompts/scoring/README.md) · [示例输入输出](../examples/scoring/mall.json)
+
+依次传递 task、evidencePack、proposal、review，按对象、范围、批次与版本校验。只有审核通过的档案可交给 v0.6，不能从 cards 直接生成正式分。区位五项实验方案与 v0.6 四项规则保持隔离。开发时使用 [scoring-prompt.mjs](../scripts/scoring-prompt.mjs) 拼接文本，后续仍需接入检索、审核、缓存和重算服务。
+
 ## v0.6 居住资源指数
 
 按[评审稿](resource-index.md)接入 [resource-index.mjs](../src/resource-index.mjs)。调用方先准备同批、同口径的核实数据。单项缺失一律传 `null`，不能用旧位置分代填。运行 `node tests/resource-index.mjs` 核对边界和示例。
