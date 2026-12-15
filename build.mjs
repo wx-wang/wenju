@@ -39,7 +39,7 @@ const facilities = Object.fromEntries(Object.entries(files).map(([k,f])=>[k,extr
 const replacements = {
   __SCHOOL_PROMPT__: literal(extract('school-research.md','school-prompt')),
   __FACILITY_PROMPTS__: literal(facilities),
-  __SCORING_MODULE__: read('src/scoring.mjs').replace(/^export /gm,''),
+  __SCORING_MODULE__: ['src/scoring.mjs','src/resource-index.mjs'].map(p=>read(p).replace(/^export /gm,'')).join('\n'),
   __MAP_DATA__: packed
 };
 let result=read('src/app.html');

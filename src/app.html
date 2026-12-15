@@ -6,7 +6,7 @@
 @media(max-width:400px){.top .actions button{padding:7px 5px}.top .actions svg{display:none}.tabs button{font-size:11px}.tabs select{font-size:11px}.title .row{gap:4px}.plot{padding:5px}.brand b{letter-spacing:0}.examples button{padding:4px 6px}.title .outline svg{display:none}}
  .dual{display:grid;grid-template-columns:1fr 1fr;gap:2px;border-radius:12px;overflow:hidden}.dual button{background:#094d48;color:white;border-radius:0;text-align:left;display:block;padding:11px 12px}.dual button+button{background:#e3f4ef;color:#075949}.dual button:hover{filter:brightness(.91)}.dual span{font-size:12px;display:block}.dual strong{font:600 24px/1.55 "Avenir Next","PingFang SC",sans-serif}.metric em{font-size:11px;color:#02755d;font-style:normal;margin-left:4px}.strips small button{font-size:12px}.evidence .card{align-self:stretch;height:100%}.cards:has(>.card:nth-child(4)){grid-template-columns:repeat(4,1fr)}.card p{line-height:1.6}.card{padding:11px}.examples button{font-size:12px}.score .metric{padding:5px 0}.score{gap:11px}.agent .reply .text{display:inline-flex}.evidence .row{flex-wrap:wrap}
 @media(max-width:1280px){.cards:has(>.card:nth-child(4)){grid-template-columns:1fr 1fr}}@media(max-width:540px){.cards:has(>.card:nth-child(4)){grid-template-columns:1fr}.evidence>.flex{flex-wrap:wrap;gap:6px}}button:focus-visible{outline:2px solid #4488c9;outline-offset:1px}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style></head><body>
+.riLink{display:flex;justify-content:space-between;align-items:center;background:#e9f5f1;padding:10px 12px;border-radius:10px;color:#075949;font-size:14px}.riLink span{font-size:12px}.riLine{display:grid;grid-template-columns:90px 1fr 46px;align-items:center;gap:8px;padding:4px 0}.riLine b{text-align:right}#riTotal{color:var(--teal);font-size:18px}#riRows{margin-bottom:12px}#riGrade{width:auto}.score .riLink{grid-column:1/-1}@media(min-width:791px) and (max-width:1110px){.score .strips{grid-row:2/4}}</style></head><body>
 <header class="top"><div class="brand"><svg viewBox="0 0 36 36"><rect width="36" height="36" rx="11" fill="#076d5f"/><path d="M6 17 18 7l12 10M10 15v12h16V15" stroke="white" fill="none" stroke-width="2.2" stroke-linejoin="round"/><circle cx="18" cy="20" r="3" fill="#b2edca"/></svg><b>问居</b><span class="location">上海</span></div><form id="searchform"><span data-icon="search"></span><input id="search" placeholder="输入上海小区名" aria-label="搜索小区" autocomplete="off"><button class="text">查询</button><div id="pop" hidden></div></form><div class="actions"><span class="status">离线地图　2026.12.13</span><button data-k="archives" class="outline"><span data-icon="archive"></span>我的档案</button><button data-k="save" class="primary"><span data-icon="save"></span>保存本次</button></div></header>
 <main class="shell"><aside class="panel agent"><div class="agentHead flex"><div class="row"><span class="spark" data-icon="spark"></span><h2>问居 Agent</h2></div><span class="status">离线原型</span></div><div class="flow" id="flow" aria-live="polite"></div><div class="composer"><div class="examples" id="examples"></div><form class="ask" id="ask"><textarea rows="2" id="input" maxlength="350" placeholder="问学校、医院，或说出距离要求…" aria-label="输入问题"></textarea><div class="flex"><button type="button" class="text sm" data-k="qwen">交给千问办公核查 ↗</button><button type="submit" class="primary" aria-label="发送"><span data-icon="up"></span></button></div></form><div class="hint">本地规则与资料回放，联网需转到千问办公。</div></div></aside>
 <section class="workspace"><div class="flex title" id="title">正在载入上海地图…</div><section class="conditions" id="conds"></section>
@@ -54,7 +54,7 @@ function openHome(i,keep=false){
  if(!keep)$('flow').innerHTML='';$('input').value='';
  msg('帮我看看'+H[0]+'，地块 '+lot(H)+'。',true);
  const best=H[7].indexOf(Math.max(...H[7]));
- msg((ready(H)?'综合宜居试算 <b>'+total(H)+' 分</b>。医院和商业已结合公开资料，学校先看距离。':'位置指数 <b>'+pct(H)+' 分</b>，资源档案待补，暂不发布综合分。')+'<p>最近的地铁站是<b>'+esc(H[5])+'</b>，直线约 '+met(H[6][1])+'。</p><p>'+(H[6][6]<=5000?'最近的铁路轨段约 '+met(H[6][6])+'。':'5 公里内未检出铁路轨段。')+'位置只能提示你去核实实际影响。</p>',false,btn('mode:3','在地图上排查不利因素 '+ic('next')));
+ msg((ready(H)?'旧版配套试算 <b>'+total(H)+' 分</b>。医院和商业已结合公开资料，学校先看距离。':'位置指数 <b>'+pct(H)+' 分</b>，先看位置分，完整资源档案待补。')+'<p>最近的地铁站是<b>'+esc(H[5])+'</b>，直线约 '+met(H[6][1])+'。</p><p>'+(H[6][6]<=5000?'最近的铁路轨段约 '+met(H[6][6])+'。':'5 公里内未检出铁路轨段。')+'位置只能提示你去核实实际影响。</p>',false,btn('mode:3','在地图上排查不利因素 '+ic('next')));
  if(known(H))msg('附近的新黄浦实验学校是民办。想读公办小学，可以按弄号核对招生地段。',false,btn('proof:0','查看学校依据 '+ic('next')));
  if(rules.length)msg('已沿用你的距离条件。'+formatRules(H,false));
  $('examples').innerHTML=[['mall','商场多大？口碑呢？'],['personal','地铁和商业优先'],['limit','地铁 ≤ 800 米，铁路 ≥ 300 米'],['edu','公办小学是哪所？'],['news','旧闻有后续吗？']].map(([k,t])=>btn('try:'+k,t,'')).join('');
@@ -163,7 +163,7 @@ function compare(){
  show('再选一处比较','<p>沿用本次条件和同一评分版本。若同名，按地图地块编号选取。</p><input id="second" placeholder="搜索小区或选择下方候选" aria-label="对比小区"><div id="options">'+options('',true)+'</div>');$('second').oninput=e=>$('options').innerHTML=options(e.target.value,true)
 }
 function versus(j){
- currentCompare=j;let b=D.homes[j],pair=[H,b],both=pair.every(ready),base=pair.map((h,i)=>'<div class="twin"><b style="color:'+(i?'#4664a8':'#057462')+'">'+esc(h[0])+'</b><p>地块 '+lot(h)+'　近'+esc(h[5])+'站</p><strong class="n">'+(both?'综合 '+total(h):'位置 '+pct(h))+'</strong>'+(pref&&both?'<p>个人适合度 '+total(h,pref)+'</p>':'')+formatRules(h,false)+'</div>').join('');
+ currentCompare=j;let b=D.homes[j],pair=[H,b],both=pair.every(ready),base=pair.map((h,i)=>'<div class="twin"><b style="color:'+(i?'#4664a8':'#057462')+'">'+esc(h[0])+'</b><p>地块 '+lot(h)+'　近'+esc(h[5])+'站</p><strong class="n">'+(both?'旧版配套 '+total(h):'位置 '+pct(h))+'</strong>'+(pref&&both?'<p>个人适合度 '+total(h,pref)+'</p>':'')+formatRules(h,false)+'</div>').join('');
  let hits=h=>rules.filter(r=>check(h,r)[0]==='ok').length;
  const reason=rules.length?'两处各满足 '+hits(H)+' / '+rules.length+' 和 '+hits(b)+' / '+rules.length+' 项。待核项不算符合。':'可以在“我的条件”设置距离门槛，再按同一标准比较。';
  show('两处小区对照','<div class="twins">'+base+'</div>'+info(reason+(both?' 共用医院和商业资料，位置逐地块重算。':' 有一侧资料不全，仅比较位置。'))+'<h3>配套位置分</h3>'+names.slice(0,6).map((n,i)=>'<div class="compare"><span>'+n+'</span>'+pair.map((h,z)=>'<div>'+h[7][i]+' 分'+bar(h[7][i],z?'#4664a8':'#057462')+'</div>').join('')+'</div>').join('')+'<h3>潜在不利因素</h3>'+risks.map((k,i)=>'<div class="compare"><span>'+lab(k)+'</span>'+pair.map(h=>'<span>'+(h[6][6+i]>5000?'待核':met(h[6][6+i]))+'</span>').join('')+'</div>').join('')+'<p>两侧资料独立核查。没有报告的地点不沿用另一侧的新闻或招生结论。</p><div class="row">'+btn('home:'+j,'切换到右侧','primary')+btn('compare','换一处','soft')+btn('saveduo','保存对比','outline')+'</div>',true)
@@ -177,10 +177,40 @@ const known=h=>['w430671374','w1101637576'].includes(h[3]),ready=h=>known(h)&&st
 function compute(h,n=stage){return applyResources(h[7],known(h)&&n>=1?2:null,known(h)&&n>=2?40000:null)}
 function values(h,n=stage){return compute(h,n).dims}
 function total(h,p=0){return ready(h)?compute(h).scores[p].toFixed(1):'待核'}
-function choice(p){close();pref=p;paint();msg(p?'已切换到<b>'+profiles[p]+'</b>。'+(ready(H)?'个人适合度为 '+total(H,p)+'，综合分仍是 '+total(H)+'。':'资料不全，先保留偏好。'):'已恢复综合权重。',false,btn('model','查看权重与依据 ↗'))}
+function choice(p){close();pref=p;paint();msg(p?'已切换到<b>'+profiles[p]+'</b>。'+(ready(H)?'个人适合度为 '+total(H,p)+'，旧版配套分仍是 '+total(H)+'。':'资料不全，先保留偏好。'):'已恢复综合权重。',false,btn('model','查看权重与依据 ↗'))}
+function resourcePanel(){
+ const sample={location:91,transit:86,mall:87,education:76,hospital:72,park:72};
+ const labels={location:'区位',transit:'交通',mall:'商业',education:'教育',hospital:'医疗',park:'生态'};
+ const rank=resourceRank(pct(H),D.homes.map(pct));
+ show('居住资源指数　v0.6',info('<b>'+esc(H[0])+'　地块 '+lot(H)+'　位置指数 '+pct(H)+' 分</b><br>缺少板块成熟度、线路评价、当年对口及完整设施分级，目前先看位置分。')+
+ '<p>本地块的位置分高于 '+rank.exceeds+'% 的上海样本地块（'+rank.n.toLocaleString()+' 个，含同分 '+rank.tied+' 个）。这里只比较地图位置。</p>'+
+ '<div class="flex"><h3>虚构样本演算</h3><b id="riTotal" aria-live="polite"></b></div>'+
+ '<p id="riNote" aria-live="polite"></p>'+
+ '<div id="riRows"></div>'+
+ '<div class="info"><div class="flex"><label for="riGrade">商场甲的等级</label><select id="riGrade">'+Object.entries(resourceGrades).map(([g,n])=>'<option value="'+g+'">'+g+' 级　'+n+' 分</option>').join('')+'</select></div>'+
+ '<div class="flex"><label for="riDistance">商场甲的距离</label><strong id="riM"></strong></div><input id="riDistance" type="range" min="0" max="5000" step="50" value="2000" style="width:100%;accent-color:var(--teal)"><div id="riTop"></div></div>'+
+ '<p><label style="display:flex;align-items:center;gap:8px"><input type="checkbox" id="riMissing" style="width:auto;margin:0"> 模拟教育对口资料缺失</label></p>'+
+ '<small>乙为 A 级 1 公里，丙为 B 级 500 米，丁为 C 级 300 米。资源贡献取等级分乘距离系数。最高三项按剩余分值递减加成，最后总分保留一位小数。不利因素与小区新闻单列。</small>'+
+ '<div class="row">'+btn('formula','查看当前地块位置分','soft')+btn('model','旧版试算与偏好')+'</div>',true);
+ function update(){
+  const m=Number($('riDistance').value);
+  const resources=[['甲',m,$('riGrade').value],['乙',1000,'A'],['丙',500,'B'],['丁',300,'C']].map(([id,meters,grade])=>({id,meters,grade,available:true}));
+  const shops=scoreFacilities('mall',resources,{complete:true});
+  const values={...sample,mall:shops.score,education:$('riMissing').checked?null:sample.education};
+  const result=resourceIndex(values);
+  const ref=result.status==='reference';
+  $('riTotal').textContent=ref?'参考 '+result.reference.toFixed(1)+' 分':result.score!=null?'示例 '+result.score.toFixed(1)+' 分':'仅看已知项';
+  $('riNote').textContent=ref?'已覆盖 '+result.coverage+'% 权重 · 教育对口待核，暂按其余五项折算。补齐教育后总分可能为 '+result.range.map(n=>n.toFixed(1)).join('～')+' 分。':'与当前小区无关。改变商场距离或勾选资料缺失，查看分数变化。';
+  $('riRows').innerHTML=Object.keys(resourceWeights).map((k,i)=>'<div class="riLine"><span>'+labels[k]+'　'+resourceWeights[k]+'%</span>'+(values[k]==null?'<span style="border-top:2px dashed #afbfbd"></span>':bar(values[k],col(keys[[0,1,4,2,3,5][i]])))+'<b>'+(values[k]==null?'待核':values[k].toFixed(1))+'</b></div>').join('');
+  $('riM').textContent=m+' 米，系数 '+(distanceFactor('mall',m)*100).toFixed(1)+'%';
+  $('riTop').textContent='贡献前三　'+shops.best.map(x=>x.id+' '+x.value.toFixed(1)).join('　')+'　→ 商业 '+shops.score.toFixed(1);
+ }
+ for(const id of ['riGrade','riDistance','riMissing'])$(id).oninput=update;
+ update();
+}
 function model(){
  let ok=ready(H);
- show('宜居试算与个人偏好',info(ok?'综合 '+total(H)+'　'+(pref?'适合度 '+total(H,pref):'选一组偏好，查看适合度'):'医院及商业档案齐全后才发布总分。位置指数 '+pct(H)+' 仅作为地图参考。')+
+ show('旧版配套试算与个人偏好',info(ok?'旧版配套 '+total(H)+'　'+(pref?'适合度 '+total(H,pref):'选一组偏好，查看适合度'):'本地块没有完整的旧版试算档案。位置指数 '+pct(H)+' 仅作为地图参考。')+
  '<div class="row">'+profiles.map((t,i)=>btn('pref:'+i,t,i===pref?'primary':'outline')).join('')+'</div><h3>六维试算　0.5</h3><p>每行依次为维度分、综合权重、个人权重。按权重相加，保留一位小数。个人底线另行核对。</p>'+
  values(H).map((x,i)=>btn('detail:'+i,names[i]+'　'+((i===3||i===4)&&!ok?'位置 '+H[7][i]:x)+'<span>'+weights[0][i]+'%　　 '+(pref?weights[pref][i]+'%':'—')+' ↗</span>','option')).join('')+
  '<p>区位、轨交、学校和公园使用地图位置分。医院与商业取 60% 位置分和 40% 资源分，先四舍五入到整数。教育只衡量邻近性。</p>'+
@@ -200,13 +230,14 @@ function replay(){
  if(!known(H)||stage!==2)return;
  let token=++run;stage=0;paint();msg('开始回放首次调查。保留地图和六项位置分，等待医院等级、商场面积两项资料。');
  setTimeout(()=>{if(token!==run)return;stage=1;paint();msg('已匹配普陀区人民医院的院址与等级。医院维度从位置分 '+H[7][3]+' 调整为 '+values(H)[3]+'，还缺商场面积。')},2000);
- setTimeout(()=>{if(token!==run)return;stage=2;paint();msg('查到天安千树一期可营业面积约 4 万㎡。商业维度为 '+values(H)[4]+'，六项齐备，综合试算 <b>'+total(H)+'</b>。独立口碑仍待查。',false,btn('mallInfo','查看面积和原文 ↗'))},4300)
+ setTimeout(()=>{if(token!==run)return;stage=2;paint();msg('查到天安千树一期可营业面积约 4 万㎡。商业维度为 '+values(H)[4]+'，旧版配套试算 <b>'+total(H)+'</b>。独立口碑仍待查。',false,btn('mallInfo','查看面积和原文 ↗'))},4300)
 }
 function extra(q){
  if(/不看学区|不考虑学区|不.*教育|看重.*商业|地铁和商业优先|交通商业优先/.test(q)){choice(1);return true}
  if(/医疗和公园优先|看重.*医疗/.test(q)){choice(2);return true}
  if(/恢复.*权重|取消偏好/.test(q)){choice(0);return true}
- if(/综合分|适合度|怎么评分|评分依据|偏好/.test(q)){model();return true}
+ if(/资源指数|综合分|怎么评分|评分依据|距离衰减|资源能级/.test(q)){resourcePanel();return true}
+ if(/适合度|偏好/.test(q)){model();return true}
  if(/对比|比较/.test(q)){let a=D.homes.map((h,i)=>[h,i]).filter(([h,i])=>i!==idx&&h[0].length>=3&&q.includes(h[0]));if(a.length===1)versus(a[0][1]);else compare();return true}
  if(!/[0-9].*(米|km)/.test(q)){
  let a=D.homes.map((h,i)=>[h,i]).filter(([h])=>h[0].length>=3&&h[0]!==H[0]&&q.includes(h[0])).sort(([h],[g])=>g[0].length-h[0].length);
@@ -218,8 +249,9 @@ function extra(q){
 }
 function enhance(){
  let s=$('score'),ok=ready(H),v=values(H),a=known(H),w=stage!==2,bad=rules.some(r=>check(H,r)[0]==='bad');
- s.querySelector('.summary').outerHTML='<div class="dual">'+btn('model','<span>综合宜居 · 试算</span><strong>'+(ok?total(H):w?'核查中':'待补查')+'</strong>','')+btn('model','<span>个人适合度 ↗</span><strong>'+(pref?total(H,pref):'设偏好')+'</strong>','')+'</div>';
- let strip=s.querySelector('.strips');strip.querySelector('b').textContent=ok?'六维试算':w?'补查中 '+stage+'/2':'六项位置分';
+ s.querySelector('.summary').outerHTML='<div class="dual">'+btn('model','<span>配套试算 v0.5</span><strong>'+(ok?total(H):w?'核查中':'待补查')+'</strong>','')+btn('model','<span>个人适合度 ↗</span><strong>'+(pref?total(H,pref):'设偏好')+'</strong>','')+'</div>';
+ s.querySelector('.dual').insertAdjacentHTML('beforebegin',btn('resourceIndex','<b>居住资源指数</b><span>位置 '+pct(H)+' · 试算 ↗</span>','riLink'));
+ let strip=s.querySelector('.strips');strip.querySelector('b').textContent=ok?'旧版六维':w?'补查中 '+stage+'/2':'六项位置分';
  strip.querySelector('button').dataset.k='model';
  strip.querySelectorAll('.metric').forEach((e,i)=>{e.dataset.k='detail:'+i;e.querySelector('b').textContent=v[i];e.querySelector('i').style.width=v[i]+'%';if(a&&((stage>0&&i===3)||(ok&&i===4)))e.querySelector('span').innerHTML+='<em>✦</em>'});
  strip.lastElementChild.innerHTML=btn('formula','位置指数 '+pct(H)+' ↗')+'　'+(bad?'<b class="risk">有条件不符</b>':ok?'✦ 含核查资料':'资质与口碑另查');
@@ -407,6 +439,7 @@ document.addEventListener('click',async e=>{
  let v=e.target.closest('[data-k]')?.dataset.k;if(!v)return;
  let [k,a,b]=v.split(':'),i=+a;
  switch(k){
+ case 'resourceIndex':return resourcePanel();
  case 'model':return model();
  case 'pref':return choice(i);
  case 'replay':return replay();
