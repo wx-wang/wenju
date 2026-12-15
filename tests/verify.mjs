@@ -1,0 +1,12 @@
+import assert from "node:assert/strict";
+import {applyResources,weights} from "../src/scoring.mjs";
+for(const w of weights)assert.equal(w.reduce((a,b)=>a+b),100);
+const a=[85,76,53,63,89,73], b=[86,82,25,73,91,96];
+const p=applyResources(a,2,40000), q=applyResources(b,2,40000);
+assert.deepEqual(p.scores,[75.4,78.5,72.5]);
+assert.deepEqual(q.scores.slice(0,2),[77.9,83.4]);
+assert.equal(applyResources(a,null,40000).scores,null);
+assert.equal(applyResources(a,2,null).scores,null);
+assert.equal(applyResources(a,2,30000).dims[4],83);
+assert.equal(applyResources(a,2,80000).dims[4],93);
+console.log("1374",p,"7576",q);
