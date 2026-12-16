@@ -1,3 +1,4 @@
+import {q3Ranks} from './src/q3-ranks.mjs';
 import {readFileSync, writeFileSync} from 'node:fs';
 import {gunzipSync} from 'node:zlib';
 const read = path => readFileSync(new URL(path,import.meta.url),'utf8');
@@ -36,7 +37,24 @@ function extract(file, tag) {
 }
 const literal = x=> JSON.stringify(x).replaceAll('<','\\u003c');
 const facilities = Object.fromEntries(Object.entries(files).map(([k,f])=>[k,extract(f,'facility')]));
+// 顺序与离线地图的 homes 一致。构建时核对案例，避免显示过期快照的参考分。
+const ranks=q3Ranks(map);
+const cases=JSON.parse(read('examples/scoring/comparison/result.json'));
+const caseScores={};
+for(const r of cases){
+  const sample=ranks.get(r.plot);
+  if(r.version!=='Q3'||r.snapshot!==map.date||!sample||
+      ['location','transit'].some(k=>JSON.stringify(r.sample[k])!==JSON.stringify(sample[k])))
+    throw Error('请先复算 Q3 案例 '+r.plot);
+  caseScores[r.plot]=r.reference;
+}
+const packRank=r=>{
+  if(!r||r.n!==map.homes.length)throw Error('当前地图样本不完整');
+  return [r.below,r.tied,r.exceeds];
+};
 const replacements = {
+  __Q3_RANKS__: literal(Array.from(ranks.values(),r=>[packRank(r.location),packRank(r.transit)])),
+  __Q3_CASES__: literal(caseScores),
   __SCHOOL_PROMPT__: literal(extract('school-research.md','school-prompt')),
   __FACILITY_PROMPTS__: literal(facilities),
   __SCORING_MODULE__: ['src/scoring.mjs','src/resource-index.mjs'].map(p=>read(p).replace(/^export /gm,'')).join('\n'),

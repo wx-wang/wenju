@@ -1,0 +1,75 @@
+{
+  "version": "Q2",
+  "plot": "w1495783161",
+  "asOf": "2026-12-16",
+  "reference": 78.8,
+  "range": [
+    78.5,
+    79
+  ],
+  "coverage": 100,
+  "missing": [],
+  "rows": {
+    "location": {
+      "grade": "B",
+      "weight": 25,
+      "score": 75,
+      "range": [
+        75,
+        75
+      ],
+      "weighted": 18.75
+    },
+    "transit": {
+      "grade": "A",
+      "weight": 25,
+      "score": 90,
+      "range": [
+        90,
+        90
+      ],
+      "weighted": 22.5
+    },
+    "mall": {
+      "grade": "A",
+      "weight": 15,
+      "score": 83.4,
+      "range": [
+        83.4,
+        83.4
+      ],
+      "weighted": 12.50775
+    },
+    "education": {
+      "grade": "B",
+      "weight": 15,
+      "score": 71.9,
+      "range": [
+        70.2,
+        73.6
+      ],
+      "weighted": 10.7856
+    },
+    "hospital": {
+      "grade": "A",
+      "weight": 10,
+      "score": 67.2,
+      "range": [
+        67.2,
+        67.2
+      ],
+      "weighted": 6.71715
+    },
+    "park": {
+      "grade": "A",
+      "weight": 10,
+      "score": 75.2,
+      "range": [
+        75.2,
+        75.2
+      ],
+      "weighted": 7.524
+    }
+  },
+  "publishable": false
+}

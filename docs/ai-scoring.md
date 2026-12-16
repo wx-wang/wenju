@@ -1,5 +1,7 @@
 # 问居 AI 资源评价机制 Q1
 
+**快速试评入口**　[Q3 区位、交通和商业组合](q3-rating.md) · [虹桥悦澜与中康公寓复算](../examples/scoring/comparison/README.md) · [Q2 基准与提示词](quick-rating.md)。看板和双盘对比页已增加 Q3 区位、交通样本百分比，旧版位置指数单独保留。
+
 产品与研发评审稿 · 上海 · 2026-12-15
 
 [千问办公操作指南与全部提示词](../prompts/scoring/README.md) · [商场演练数据](../examples/scoring/mall.json) · [小区居住资源指数 v0.6](resource-index.md)

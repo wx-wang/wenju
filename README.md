@@ -1,5 +1,16 @@
 # 问居 Wenju
 
+**快速试评入口**　[Q3 区位、交通和商业组合](docs/q3-rating.md) · [虹桥悦澜与中康公寓复算](examples/scoring/comparison/README.md) · [Q2 基准与提示词](docs/quick-rating.md)。看板和双盘对比页已增加 Q3 区位、交通样本百分比，旧版位置指数单独保留。
+
+[Q3 三阶段提示词](prompts/scoring/quick/q3.md) · [虹桥悦澜](examples/scoring/hongqiao/README.md) · [中康公寓](examples/scoring/zhongkang/README.md) · [结果 JSON](examples/scoring/comparison/result.json)
+
+| 案例 | Q3 参考分 | 区位超过样本比例 | 交通超过样本比例 |
+| --- | ---: | ---: | ---: |
+| 虹桥悦澜 | 73.8 | 41.7% | 84.6% |
+| 中康公寓 | 77.7 | 74.1% | 74.2% |
+
+点开看板的「Q3 · 上海住宅地块样本」查看较低和同分数量。样本含 9,893 个住宅地块，同一小区可能包含多个地块。仅区位与交通有同版全量样本。
+
 输入上海小区名，在同一页查看周边配套、潜在不利因素和调查依据，再加一处小区比较。左侧是居住问答，右侧是可以切换图层的地图与评分看板。
 
 ![问居单页原型，展示中远两湾城的地铁、商场、学校、医院和铁路距离](docs/preview.png)

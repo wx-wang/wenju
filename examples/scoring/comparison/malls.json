@@ -1,0 +1,121 @@
+{
+  "version": "Q3",
+  "snapshot": "2026-12-13 UTC",
+  "asOf": "2026-12-16",
+  "hongqiao": {
+    "plot": "w1495783161",
+    "projects": [
+      {
+        "id": "panlong",
+        "name": "蟠龙天地",
+        "grade": "A",
+        "evidence": "沿用本地块 Q2 商业审查，两个候选入口合并。",
+        "sources": [
+          "../hongqiao/input.json"
+        ],
+        "primary": true
+      },
+      {
+        "id": "w838956967",
+        "name": "夏都小镇",
+        "grade": "B",
+        "evidence": "特色步行街，有餐饮、文旅休闲活动。",
+        "sources": [
+          "https://sww.sh.gov.cn/swdt/20250929/bcb179fc1ddf4e4b9d6d008db83a21ed.html",
+          "https://rwxz.qplll.net/home/point?id=09d79306-4c2c-457a-ac99-56fa08f8a3e1&l=a70c0127-3135-4923-b53a-b195da20da51"
+        ]
+      },
+      {
+        "id": "w264572746",
+        "name": "丰尚国际广场",
+        "grade": "B",
+        "evidence": "生鲜、进口超市和餐饮。业态报道为 2023 年，需更新营业核验。",
+        "sources": [
+          "https://news.xinmin.cn/2023/01/03/32291329.html"
+        ]
+      },
+      {
+        "id": "w1377939840",
+        "name": "天空万科广场",
+        "grade": "A",
+        "evidence": "区级标杆商业载体，五一重点商圈之一。试评 A，未将多商圈合计客流归给单体。",
+        "sources": [
+          "https://www.shqp.gov.cn/shqp/shms/20260507/1370887.html",
+          "https://www.shqp.gov.cn/shqp/zwgk/tabl/qzxbl/20251031/1337539.html",
+          "https://www.shqp.gov.cn/shqp/qpyw/20220705/950086.html"
+        ]
+      }
+    ],
+    "scenario": {
+      "id": "showay",
+      "name": "首位奥特莱斯",
+      "grade": "A",
+      "point": [
+        121.291812,
+        31.189215
+      ],
+      "evidence": "仅情景。假设达到 A，借同址首位中心商户的检索点估距，未核定商业项目入口。",
+      "sources": [
+        "https://www.shqp.gov.cn/mac/gzdt/20250106/1223468.html",
+        "https://www.amap.com/place/B0K1KDC8TA"
+      ]
+    }
+  },
+  "zhongkang": {
+    "plot": "w1373105066",
+    "projects": [
+      {
+        "id": "n7150947670",
+        "name": "上海万象城",
+        "grade": "A",
+        "primary": true,
+        "evidence": "沿用本地块 Q2 商业审查。",
+        "sources": [
+          "../zhongkang/input.json"
+        ]
+      },
+      {
+        "id": "w1195586481",
+        "name": "虹井生活广场",
+        "grade": "B",
+        "evidence": "乐坊虹井生活广场，含餐饮、零售、亲子。业态报道为 2020 年，需更新营业核验。",
+        "sources": [
+          "https://m.thepaper.cn/newsDetail_forward_9136237"
+        ]
+      },
+      {
+        "id": "w1159177638",
+        "name": "井亭天地生活广场",
+        "grade": "B",
+        "evidence": "韩国街核心，餐饮和活动场景。后街、夜市与主商业体合并。",
+        "sources": [
+          "https://www.jfdaily.com/sgh/detail?id=4110549"
+        ]
+      },
+      {
+        "id": "w372676957",
+        "name": "亿厘新天地",
+        "grade": null,
+        "evidence": "可识别独立项目，缺项目自身业态证据，不借用阿拉城评级。",
+        "sources": [
+          "https://m.thepaper.cn/newsDetail_forward_29863684"
+        ]
+      }
+    ],
+    "scenario": {
+      "id": "aegean",
+      "name": "上海爱琴海购物公园",
+      "grade": "A",
+      "point": [
+        121.373308,
+        31.174863
+      ],
+      "evidence": "仅情景。集团介绍多种业态，区域集聚有依据。假设按 A，采用高德检索返回的点估距，详情页坐标精度有限。",
+      "sources": [
+        "https://aegeangroup.com.cn/project/street_detail.aspx?ID=16",
+        "https://www.mhrd.gov.cn/warehouse/upload/20250213165206402.pdf#page=27",
+        "https://ditu.amap.com/place/B0FFG3339P"
+      ]
+    }
+  }
+}

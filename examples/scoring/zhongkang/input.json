@@ -1,0 +1,239 @@
+{
+  "task": {
+    "version": "Q2",
+    "plot": "w1373105066",
+    "asOf": "2026-12-16",
+    "scope": "上海市闵行区虹桥镇龙柏三村中康公寓，青杉路26弄。以中康公寓地块参考点计算，周边六维资源。",
+    "snapshot": "问居 index.html · OSM 2026-12-13 UTC · w1373105066"
+  },
+  "evidencePack": {
+    "version": "Q2",
+    "plot": "w1373105066",
+    "asOf": "2026-12-16",
+    "sources": {
+      "map": "问居 index.html · OSM 2026-12-13 UTC · w1373105066",
+      "core": "https://www.shanghai.gov.cn/nw4411/20260814/f8308e7f948247e892a4e8726d3b73b1.html",
+      "primary": "https://www.shanghai.gov.cn/mhqywjy/20260408/883a040956604fa7a0382dd89e59b899.html",
+      "middle": "https://www.shanghai.gov.cn/mhqywjy/20260617/d2fa95eaaa9f4acf80f7715fbc123a68.html",
+      "pSchool": "https://www.shanghai.gov.cn/mhqywjy/20260408/7bea228417df4bd6aa2f0dcd969a85d6.html",
+      "mSchool": "https://www.shanghai.gov.cn/mhqywjy/20260408/9fd7ed5e28d44a85a78c5793dfeb0ccc.html",
+      "mall": "https://www.meet-in-shanghai.net/cn/guide/shanghai-mixc-has-an-outdoor-street-and-a-1000squaremeter-green-social-center-188261/",
+      "retail": "https://app.xinhuanet.com/news/article.html?articleId=2026040923a0f2bf8b2045d3ab0fcdd420c2d2a0",
+      "mallNow": "https://www.shanghai.gov.cn/nw17239/20261015/ed421e8a86114a5bb1714148dacab1ce.html",
+      "clinic": "https://m.tcmmh.com/plus/list.php?tid=1",
+      "medList": "https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/xxgk_ylbzj_zhzw_jgxx_xsdw/content/4C412FED-3697-11ED-98AC-AE63F230779F.htm",
+      "park": "https://lhsr.sh.gov.cn/ywdt/20230605/b0b29b59-a60e-4d07-9981-8721b2a4847c.html",
+      "open": "https://www.shanghai.gov.cn/nw15343/20261102/42327ae5466b4a6b84c55abe00447273.html",
+      "fix": "https://zwgk.shmh.gov.cn/mh-xxgk-cms/website/mh_xxgk/xzxk11/content/739c619b-ec9d-4ec8-b626-332b4b1e423c.htm",
+      "lift": "https://sghexport.shobserver.com/html/baijiahao/2021/02/28/370848.html",
+      "near": "https://m.thepaper.cn/newsDetail_forward_9136237",
+      "aegean": "https://aegeangroup.com.cn/project/street_detail.aspx?ID=16",
+      "metro": "https://jtw.sh.gov.cn/zxzfxx/20180605/0010-2372.html",
+      "aegeanPoint": "https://ditu.amap.com/place/B0FFG3339P"
+    },
+    "rows": {
+      "location": {
+        "subject": "龙柏片区",
+        "facts": [
+          "冻结的十节点中漕河泾开发区约2,834米，虹桥火车站约5,179米。",
+          "漕河泾有在运营的产业及就业功能。"
+        ],
+        "refs": [
+          "map",
+          "core"
+        ],
+        "gap": "节点是位置代理，非完整就业清单。",
+        "available": true
+      },
+      "transit": {
+        "subject": "龙柏新村站",
+        "facts": [
+          "参考点至10号线龙柏新村站约129米。",
+          "800米内一线，下一处紫藤路站约910米，也属10号线。9号线合川路站约1,915米。"
+        ],
+        "refs": [
+          "map",
+          "metro"
+        ],
+        "gap": "站点直线距离不代表步行或进闸时间。",
+        "available": true
+      },
+      "mall": {
+        "subject": "上海万象城（吴中路）",
+        "facts": [
+          "市文旅推广资料介绍购物中心体量约24万平方米、约400个品牌。",
+          "新华网报道2026年清明假期客流24.6万人次，有多家餐饮商户。区政府2026年10月仍有活动信息。"
+        ],
+        "refs": [
+          "mall",
+          "retail",
+          "mallNow",
+          "map",
+          "aegean",
+          "aegeanPoint"
+        ],
+        "gap": "地图取商场点位。近处虹井生活广场另列，不叠加。爱琴海另列，原文地图中心点精度有限，不与万象城累计。",
+        "available": true,
+        "meters": 805
+      },
+      "education": {
+        "subject": "龙柏第一小学与上海市龙柏中学",
+        "facts": [
+          "2026年市政府两张划片表均列中康公寓青杉路26弄。",
+          "两校校舍达标，规定专用教室、实验室和计算机房配齐。"
+        ],
+        "refs": [
+          "primary",
+          "middle",
+          "pSchool",
+          "mSchool",
+          "map"
+        ],
+        "gap": "不能推定个人录取或教学结果。",
+        "available": true,
+        "primary": [
+          666
+        ],
+        "middle": [
+          618
+        ]
+      },
+      "hospital": {
+        "subject": "上海合川莱茵中医医院",
+        "facts": [
+          "闵行区公开医保信息可核合川路3071号机构身份。",
+          "院方介绍有内外妇儿等科室，近500张实开床位，以中医及中西医结合为主。"
+        ],
+        "refs": [
+          "clinic",
+          "medList",
+          "map"
+        ],
+        "gap": "按近距离综合服务供给衡量，不涵盖全部专科资源。",
+        "available": true,
+        "meters": 902
+      },
+      "park": {
+        "subject": "闵行文化公园",
+        "facts": [
+          "市绿化市容局介绍公园总面积84.84公顷，具有绿化景观与足球场。",
+          "2026年11月政府信息记录园内公益演奏活动。"
+        ],
+        "refs": [
+          "park",
+          "open",
+          "map"
+        ],
+        "gap": "采用公园图形边界，实际入园路径待核。",
+        "available": true,
+        "meters": 1183
+      }
+    }
+  },
+  "proposal": {
+    "version": "Q2",
+    "plot": "w1373105066",
+    "asOf": "2026-12-16",
+    "rows": {
+      "location": {
+        "grade": "B",
+        "reason": "5公里内有一处核心节点。",
+        "downgrade": "若节点位置或实际功能失效，重评。",
+        "refs": [
+          "map",
+          "core"
+        ]
+      },
+      "transit": {
+        "grade": "B",
+        "reason": "在航中路支线上，800米内只有一条运营线路。",
+        "downgrade": "若站点停用或实际口径改变需重算。",
+        "refs": [
+          "map",
+          "metro"
+        ]
+      },
+      "mall": {
+        "grade": "A",
+        "reason": "购物餐饮多业态且具有区域吸引力，缺跨城长期客源证据。",
+        "downgrade": "若主要业态停运或区域功能退化，需重查。",
+        "refs": [
+          "mall",
+          "retail",
+          "mallNow",
+          "map"
+        ]
+      },
+      "education": {
+        "grade": "B",
+        "reason": "小学和初中均有地段与基础资源证据，未确认两校均有常设特色课程。",
+        "downgrade": "若门牌、学段或划片更新，重新校验。",
+        "refs": [
+          "primary",
+          "middle",
+          "pSchool",
+          "mSchool",
+          "map"
+        ]
+      },
+      "hospital": {
+        "grade": "B",
+        "reason": "最近有多科室服务的综合性中医医院。无明确跨区中心证据。",
+        "downgrade": "若多科室实质服务已不在该院址提供，应退查。",
+        "refs": [
+          "clinic",
+          "medList",
+          "map"
+        ]
+      },
+      "park": {
+        "grade": "A",
+        "reason": "大型综合公园，景观、运动、文化活动并存。市域稀缺性缺证。",
+        "downgrade": "若相近边界无法通行或可用区域受限，复核距离与评级。",
+        "refs": [
+          "park",
+          "open",
+          "map"
+        ]
+      }
+    }
+  },
+  "review": {
+    "version": "Q2",
+    "plot": "w1373105066",
+    "asOf": "2026-12-16",
+    "method": "同一助手查阅原文并核对，非独立评审。",
+    "rows": {
+      "location": {
+        "grade": "B",
+        "decision": "reference",
+        "note": "第二个距阈值179米，仍按相同标准处理。"
+      },
+      "transit": {
+        "grade": "B",
+        "decision": "reference",
+        "note": "同线不同站不叠加，虹桥火车站方向与本站不在同一支路。"
+      },
+      "mall": {
+        "grade": "A",
+        "decision": "reference",
+        "note": "用已核实的区域购物中心，不能按节日客流推算日均。"
+      },
+      "education": {
+        "grade": "B",
+        "decision": "reference",
+        "note": "未用更近的金汇高中替代实际小学及初中。"
+      },
+      "hospital": {
+        "grade": "B",
+        "decision": "reference",
+        "note": "医保结算等级不当作医院等级，未按更远三甲医院加分。"
+      },
+      "park": {
+        "grade": "A",
+        "decision": "reference",
+        "note": "按公园整体规模评估，不将其全算成可进入草坪。"
+      }
+    }
+  }
+}

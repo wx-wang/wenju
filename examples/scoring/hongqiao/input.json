@@ -1,0 +1,237 @@
+{
+  "task": {
+    "version": "Q2",
+    "plot": "w1495783161",
+    "asOf": "2026-12-16",
+    "scope": "上海青浦区虹桥悦澜，蟠中路388弄。核实六维资源和限制，不含个人资格。",
+    "snapshot": "问居 index.html · OSM 2026-12-13 UTC · w1495783161"
+  },
+  "evidencePack": {
+    "version": "Q2",
+    "plot": "w1495783161",
+    "asOf": "2026-12-16",
+    "sources": {
+      "map": "问居 index.html · OSM 2026-12-13 UTC · w1495783161",
+      "location": "https://www.shqp.gov.cn/shqp/qpyw/20260924/1395678.html",
+      "district": "https://www.shqp.gov.cn/shqp/qpzdjcbs/szgx/20231115/1147729.html",
+      "primary": "https://www.shanghai.gov.cn/qpqywjy/20260509/c94a7342b1a746c9ae32d5dff0cbf330.html",
+      "middle": "https://www.shanghai.gov.cn/qpqywjy/20260509/3aa7398de7994d2ab1800e392fdbc1a0.html",
+      "school": "https://www.shanghai.gov.cn/qpqywjy/20260509/4b4f504eff3148418d501ae9a452b47b.html",
+      "mall": "https://sww.sh.gov.cn/swdt/20260928/c89fca7467674ca680628a5a0efdcf6a.html",
+      "park": "https://www.shanghai.gov.cn/nw17239/20250421/481ec6ba841045c2a9cf4816f090bb06.html",
+      "area": "https://www.shanghai.gov.cn/nw4411/20250315/e4497372049943e5bb29f794c258da2c.html?siteId=1",
+      "hospital": "https://www.huashan.org.cn/yygk/hsyyjs.htm",
+      "metro": "https://www.shanghai.gov.cn/nw17239/20261104/88bfa0ca1cb24cf48953b35ae019e086.html",
+      "gate1": "https://ditu.amap.com/place/B0LD2BGNNB",
+      "gate2": "https://ditu.amap.com/place/B0L0KRQGMO"
+    },
+    "rows": {
+      "location": {
+        "subject": "西虹桥片区",
+        "available": true,
+        "facts": [
+          "固定十个核心节点内，5 公里范围有虹桥火车站一处，约 3.42 公里，次近为漕河泾开发区约 10.96 公里",
+          "区政府披露西虹桥企业服务中心和徐泾已入驻的产业园区"
+        ],
+        "refs": [
+          "map",
+          "location",
+          "district"
+        ],
+        "gap": "节点清单不是全部就业中心。"
+      },
+      "transit": {
+        "subject": "2 号线蟠祥路·国家会计学院站与 17 号线蟠龙路站",
+        "available": true,
+        "facts": [
+          "两站直线约 439、525 米，各对应一条运营线路",
+          "快照中两个起点均经国家会展中心直达虹桥火车站"
+        ],
+        "refs": [
+          "map",
+          "metro"
+        ],
+        "gap": "无真实步行路径，展会时段可能有临时措施。"
+      },
+      "mall": {
+        "subject": "蟠龙天地商业街区",
+        "available": true,
+        "facts": [
+          "上海市政府公布其获国家级旅游休闲街区认定，并有约 5 万平方米商业体",
+          "上海市商务委 2026 年 9 月披露近 200 家品牌商户，例举运动零售、咖啡店等"
+        ],
+        "refs": [
+          "area",
+          "mall",
+          "gate1",
+          "gate2",
+          "map"
+        ],
+        "gap": "缺完整生鲜、便民服务和跨期客源。测距为两个候选入口的较近者。",
+        "meters": 894,
+        "gateMeters": [
+          894,
+          924
+        ]
+      },
+      "education": {
+        "subject": "蟠中路 388 弄 · 2026 年公办小学及初中",
+        "available": true,
+        "facts": [
+          "两张划片表列徐泾第一小学、第二小学和徐泾中学",
+          "2026 年配置表显示三校校舍场地达标，规定专用教室、实验室及计算机房配齐"
+        ],
+        "refs": [
+          "primary",
+          "middle",
+          "school",
+          "map"
+        ],
+        "gap": "小学分配与实际就读校区未定，地图中徐泾中学有两个记录。",
+        "primary": [
+          1190,
+          1864
+        ],
+        "middle": [
+          1282,
+          1728
+        ]
+      },
+      "hospital": {
+        "subject": "复旦大学附属华山医院虹桥院区",
+        "available": true,
+        "facts": [
+          "院方披露虹桥院区核定床位 800 张及 40 间手术室",
+          "院区有神经科学多学科融合病房、创伤中心及相应服务团队"
+        ],
+        "refs": [
+          "hospital",
+          "map"
+        ],
+        "gap": "未核实全部综合日常服务、急诊时间及实际开放床位。",
+        "meters": 2691
+      },
+      "park": {
+        "subject": "蟠龙天地公共绿地，童心乐园为活动点",
+        "available": true,
+        "facts": [
+          "上海市政府披露约 23 万平方米公共绿地及水系",
+          "市政府亲子出游资料将童心乐园列为蟠龙天地的一处活动场所，并介绍植物观赏与儿童游乐"
+        ],
+        "refs": [
+          "area",
+          "park",
+          "map"
+        ],
+        "gap": "828 米为活动点距离，非出入口或实走距离，未核实所有区域开放时间。",
+        "meters": 828
+      }
+    }
+  },
+  "proposal": {
+    "version": "Q2",
+    "plot": "w1495783161",
+    "asOf": "2026-12-16",
+    "rows": {
+      "location": {
+        "grade": "B",
+        "refs": [
+          "map",
+          "location",
+          "district"
+        ],
+        "reason": "有枢纽与已运营的片区功能，5 公里内第二处核心节点不满足 A。",
+        "downgrade": "若核定的节点或运营状态发生变化，按相同清单复算。"
+      },
+      "transit": {
+        "grade": "A",
+        "refs": [
+          "map",
+          "metro"
+        ],
+        "reason": "800 米内有两条直达枢纽的线路，没有第三条线。",
+        "downgrade": "若一线长期停运或站点定位超出半径，重评级。"
+      },
+      "mall": {
+        "grade": "A",
+        "refs": [
+          "area",
+          "mall",
+          "gate1",
+          "gate2",
+          "map"
+        ],
+        "reason": "目的地吸引力与多品类经营均有支持。不能仅凭文旅称号评 S。",
+        "downgrade": "若商户已大规模退出或零售服务长期停止，需下调。"
+      },
+      "education": {
+        "grade": "B",
+        "refs": [
+          "primary",
+          "middle",
+          "school",
+          "map"
+        ],
+        "reason": "两学段有公开地段及基本资源，缺跨校常设特色资源证据。",
+        "downgrade": "若门牌不适用或基本设施范围不符，应暂停评级重查。"
+      },
+      "hospital": {
+        "grade": "A",
+        "refs": [
+          "hospital",
+          "map"
+        ],
+        "reason": "院区本身有明确的专科中心和规模支撑，完整综合服务证据不足以评 S。",
+        "downgrade": "若该院区相关中心迁出或仅属其他院区，须降级或退查。"
+      },
+      "park": {
+        "grade": "A",
+        "refs": [
+          "area",
+          "park",
+          "map"
+        ],
+        "reason": "有大面积公共绿地及游乐和自然休闲功能，缺独立稀缺性及长期开放证据。",
+        "downgrade": "若活动点长期关闭或无法公开进入，撤销这个可达性依据。"
+      }
+    }
+  },
+  "review": {
+    "version": "Q2",
+    "plot": "w1495783161",
+    "asOf": "2026-12-16",
+    "method": "同一助手基于原文和快照逐项自核，仅供产品试评",
+    "rows": {
+      "location": {
+        "decision": "reference",
+        "grade": "B",
+        "note": "只看现有功能，未把未来规划加分。"
+      },
+      "transit": {
+        "decision": "reference",
+        "grade": "A",
+        "note": "按不同线路去重。未将会展期的客流推广到平日。"
+      },
+      "mall": {
+        "decision": "reference",
+        "grade": "A",
+        "note": "旧版 B 仅针对品牌一项，新档评价整个商业体。没有把童心乐园当商场入口。"
+      },
+      "education": {
+        "decision": "reference",
+        "grade": "B",
+        "note": "只评地段公共供给。未以附近高中、教师职称比或个人录取作评级依据。"
+      },
+      "hospital": {
+        "decision": "reference",
+        "grade": "A",
+        "note": "医院整体资质不用来代替院区服务。只给一处代表医院计分。"
+      },
+      "park": {
+        "decision": "reference",
+        "grade": "A",
+        "note": "不因商业知名度给生态加分，未将同一绿地多个设施重复累计。"
+      }
+    }
+  }
+}
